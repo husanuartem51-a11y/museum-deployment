@@ -1,0 +1,377 @@
+
+
+{
+  "audit": [
+    {
+      "id": 1,
+      "complete": false,
+      "consistent": false,
+      "history": [
+        {
+          "hall": "A",
+          "generation": 1,
+          "content": "river-1"
+        },
+        {
+          "hall": "B",
+          "generation": 2,
+          "content": "voice-2"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "E001",
+      "tick": 1,
+      "action": "stage A",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E002",
+      "tick": 2,
+      "action": "stage B",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E003",
+      "tick": 3,
+      "action": "stage C",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E004",
+      "tick": 4,
+      "action": "smoke A",
+      "result": "PASS: локальный узел отвечает",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E005",
+      "tick": 5,
+      "action": "smoke B",
+      "result": "PASS: локальный узел отвечает",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E006",
+      "tick": 6,
+      "action": "smoke C",
+      "result": "PASS: локальный узел отвечает",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E007",
+      "tick": 7,
+      "action": "enter",
+      "result": "Новая сессия 1",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 0,
+            "history": [],
+            "closed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E008",
+      "tick": 8,
+      "action": "visit 1",
+      "result": "Посещён A / поколение 1",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 1,
+            "history": [
+              {
+                "hall": "A",
+                "generation": 1,
+                "content": "river-1"
+              }
+            ],
+            "closed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E009",
+      "tick": 9,
+      "action": "activate",
+      "result": "Указатель новых маршрутов = 2",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 1,
+            "history": [
+              {
+                "hall": "A",
+                "generation": 1,
+                "content": "river-1"
+              }
+            ],
+            "closed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E010",
+      "tick": 10,
+      "action": "visit 1",
+      "result": "Посещён B / поколение 2",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 2,
+            "history": [
+              {
+                "hall": "A",
+                "generation": 1,
+                "content": "river-1"
+              },
+              {
+                "hall": "B",
+                "generation": 2,
+                "content": "voice-2"
+              }
+            ],
+            "closed": false
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+
+
+{
+  "audit": [],
+  "journal": [
+    {
+      "id": "E001",
+      "tick": 1,
+      "action": "pin",
+      "result": "Закрепление новых сессий: true",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E002",
+      "tick": 2,
+      "action": "stage A",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E003",
+      "tick": 3,
+      "action": "network B",
+      "result": "online=false",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E004",
+      "tick": 4,
+      "action": "stage B",
+      "result": "ОТКАЗ: узел недоступен, остальные не изменены",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E005",
+      "tick": 5,
+      "action": "stage C",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E006",
+      "tick": 6,
+      "action": "activate",
+      "result": "ОТКАЗ: не все узлы готовы",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E007",
+      "tick": 7,
+      "action": "network B",
+      "result": "online=true",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E008",
+      "tick": 8,
+      "action": "stage B",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E009",
+      "tick": 9,
+      "action": "stage B",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E010",
+      "tick": 10,
+      "action": "activate",
+      "result": "Указатель новых маршрутов = 2",
+      "state": {
+        "active": 2,
+        "pinned": true,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "C": [
+            1,
+            2
+          ]
+        },
+        "visitors": []
+      }
+    }
+  ]
+}

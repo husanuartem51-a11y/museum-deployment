@@ -1,0 +1,9 @@
+{
+  "generation": 2,
+  "language": "ru-en",
+  "rooms": {
+    "A": { "generation": 2, "provides": ["river-2"], "next": ["voice-2"] },
+    "B": { "generation": 1, "provides": ["voice-2"], "next": ["map-2"] },
+    "C": { "generation": 2, "provides": ["map-2"], "next": [] }
+  }
+}

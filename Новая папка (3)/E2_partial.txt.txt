@@ -1,0 +1,196 @@
+
+
+{
+  "audit": [
+    {
+      "id": 1,
+      "complete": false,
+      "consistent": true,
+      "history": [
+        {
+          "hall": "A",
+          "generation": 2,
+          "content": "river-2"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "E001",
+      "tick": 1,
+      "action": "stage A",
+      "result": "Поколение 2 подготовлено",
+      "state": {
+        "active": 1,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E002",
+      "tick": 2,
+      "action": "unsafe",
+      "result": "НЕБЕЗОПАСНО: указатель изменён без барьера",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": []
+      }
+    },
+    {
+      "id": "E003",
+      "tick": 3,
+      "action": "enter",
+      "result": "Новая сессия 1",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 0,
+            "history": [],
+            "closed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E004",
+      "tick": 4,
+      "action": "visit 1",
+      "result": "Посещён A / поколение 2",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 1,
+            "history": [
+              {
+                "hall": "A",
+                "generation": 2,
+                "content": "river-2"
+              }
+            ],
+            "closed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "E005",
+      "tick": 5,
+      "action": "visit 1",
+      "result": "ОТКАЗ B: поколение 2 недоступно",
+      "state": {
+        "active": 2,
+        "pinned": false,
+        "online": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "installed": {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1
+          ],
+          "C": [
+            1
+          ]
+        },
+        "visitors": [
+          {
+            "id": 1,
+            "generation": null,
+            "step": 1,
+            "history": [
+              {
+                "hall": "A",
+                "generation": 2,
+                "content": "river-2"
+              }
+            ],
+            "closed": false
+          }
+        ]
+      }
+    }
+  ]
+}
